@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NEWSAR Collective</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-zinc-950 text-zinc-100">
+
+  <!-- Banner -->
+  <section class="w-full">
+    <img src="E2B7A9C3-DBC3-4F41-B09E-BAE0EB1E829D.PNG" alt="NEWSAR Banner" class="w-full" />
+  </section>
+
+  <!-- Latest Releases (auto-updates via YouTube & Spotify) -->
+  <section id="releases" class="max-w-6xl mx-auto px-4 py-12">
+    <div class="flex items-center justify-between flex-wrap gap-4">
+      <div>
+        <h2 class="text-3xl font-black flex items-center gap-2">Latest Releases <span class="inline-flex items-center gap-1 text-xs font-semibold px-2 py-1 rounded-lg bg-emerald-500/15 text-emerald-300 border border-emerald-400/20">● LIVE</span></h2>
+        <p class="text-white/70">Add a new track/video to your public playlists and it shows up here automatically.</p>
+      </div>
+      <div class="flex gap-2 rounded-xl p-1 bg-white/5 border border-white/10" role="tablist">
+        <button class="rel-tab px-3 py-1.5 rounded-lg text-sm bg-white text-zinc-900 font-semibold" data-key="yt">YouTube</button>
+        <button class="rel-tab px-3 py-1.5 rounded-lg text-sm hover:bg-white/10" data-key="sp">Spotify</button>
+      </div>
+    </div>
+
+    <div class="mt-6 grid">
+      <!-- YouTube playlist embed -->
+      <div class="rel-panel" id="rel-yt">
+        <div class="aspect-video rounded-xl overflow-hidden border border-white/10">
+          <iframe class="w-full h-full" src="https://www.youtube.com/embed/videoseries?list=YOUR_NEWSAR_YOUTUBE_PLAYLIST_ID" title="NEWSAR — Latest on YouTube" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <p class="text-xs text-white/60 mt-2">Tip: keep a single public playlist for new uploads; when you add a video there, this section updates instantly.</p>
+      </div>
+
+      <!-- Spotify playlist embed -->
+      <div class="rel-panel hidden" id="rel-sp">
+        <div class="aspect-video rounded-xl overflow-hidden border border-white/10">
+          <iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/YOUR_NEWSAR_SPOTIFY_PLAYLIST_ID?utm_source=generator" width="100%" height="100%" frameBorder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+        <p class="text-xs text-white/60 mt-2">Add every new single to this playlist; the embed refreshes automatically.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live Artist Feeds (auto-updating embeds) -->
+  <section id="live" class="max-w-6xl mx-auto px-4 py-12">
+    <h2 class="text-3xl font-black mb-6">Live Artist Feeds</h2>
+    <p class="text-white/70 mb-6">These Spotify artist embeds update automatically when you release new music. Buttons link to Apple Music & YouTube Music.</p>
+    <div class="grid md:grid-cols-2 gap-6">
+
+      <!-- $aveo -->
+      <article class="rounded-2xl overflow-hidden border border-white/10">
+        <header class="px-5 pt-4 pb-3 flex items-center justify-between bg-white/5">
+          <h3 class="font-bold text-lg">$aveo</h3>
+          <div class="flex gap-3 text-sm">
+            <a class="underline decoration-dotted hover:text-white" target="_blank" href="https://music.apple.com/us/artist/%24aveo/1739824337">Apple Music</a>
+            <a class="underline decoration-dotted hover:text-white" target="_blank" href="https://music.youtube.com/channel/UCif2S6VKC2v2qMvii8gJkQQ?si=wAYgyQ6VOqb1zIej">YouTube Music</a>
+          </div>
+        </header>
+        <iframe style="border:0; width:100%; height:352px" src="https://open.spotify.com/embed/artist/0pY7GPgdTsByXTiQFEltP7" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      </article>
+
+      <!-- ThatKiddIsaac -->
+      <article class="rounded-2xl overflow-hidden border border-white/10">
+        <header class="px-5 pt-4 pb-3 flex items-center justify-between bg-white/5">
+          <h3 class="font-bold text-lg">ThatKiddIsaac</h3>
+          <div class="flex gap-3 text-sm">
+            <a class="underline decoration-dotted hover:text-white" target="_blank" href="https://music.apple.com/us/artist/thatkiddisaac/1688465183">Apple Music</a>
+            <a class="underline decoration-dotted hover:text-white" target="_blank" href="https://music.youtube.com/channel/UC4Tsig0RVOMIhFbsL2Sj37g?si=erXAMGTs7yJ9KFz1">YouTube Music</a>
+          </div>
+        </header>
+        <iframe style="border:0; width:100%; height:352px" src="https://open.spotify.com/embed/artist/5zeynrvQN9PxPC5jaLoTCO" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      </article>
+
+      <!-- 7 GRANDY -->
+      <article class="rounded-2xl overflow-hidden border border-white/10">
+        <header class="px-5 pt-4 pb-3 flex items-center justify-between bg-white/5">
+          <h3 class="font-bold text-lg">7 GRANDY</h3>
+          <div class="flex gap-3 text-sm">
+            <a class="underline decoration-dotted hover:text-white" target="_blank" href="https://music.apple.com/us/artist/7-grandy/1448907382">Apple Music</a>
+            <a class="underline decoration-dotted hover:text-white" target="_blank" href="https://music.youtube.com/channel/UCvzbClyYs9gNEnGbsTActIQ?si=PmyozAIgjCaATN0n">YouTube Music</a>
+          </div>
+        </header>
+        <iframe style="border:0; width:100%; height:352px" src="https://open.spotify.com/embed/artist/3KQp6loWHv0Vr7tCtlKWnL" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      </article>
+
+      <!-- DEC -->
+      <article class="rounded-2xl overflow-hidden border border-white/10">
+        <header class="px-5 pt-4 pb-3 flex items-center justify-between bg-white/5">
+          <h3 class="font-bold text-lg">DEC</h3>
+          <div class="flex gap-3 text-sm">
+            <a class="underline decoration-dotted hover:text-white" target="_blank" href="https://music.apple.com/us/artist/rylan-parker/1661702281">Apple Music</a>
+            <a class="underline decoration-dotted hover:text-white" target="_blank" href="https://music.youtube.com/channel/UCSuZZp_8R9pM8s2dzvi44Yw?si=Ry4lAJ365UiaWgEd">YouTube Music</a>
+          </div>
+        </header>
+        <iframe style="border:0; width:100%; height:352px" src="https://open.spotify.com/embed/artist/2NXw1Z83ifJgkpKF2oKi3N" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      </article>
+
+      <!-- Rylan Parker -->
+      <article class="rounded-2xl overflow-hidden border border-white/10">
+        <header class="px-5 pt-4 pb-3 flex items-center justify-between bg-white/5">
+          <h3 class="font-bold text-lg">Rylan Parker</h3>
+          <div class="flex gap-3 text-sm">
+            <a class="underline decoration-dotted hover:text-white" target="_blank" href="https://music.apple.com/us/artist/rylan-parker/1661702281">Apple Music</a>
+            <a class="underline decoration-dotted hover:text-white" target="_blank" href="https://music.youtube.com/channel/UCTSZ_4vk6KtooXy_iZRi8dw?si=WuBo1zsP2ZKcAqks">YouTube Music</a>
+          </div>
+        </header>
+        <iframe style="border:0; width:100%; height:352px" src="https://open.spotify.com/embed/artist/10h34YN712Jl8RnY7RTGsk" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      </article>
+
+      <!-- Lil Kota the GOAT -->
+      <article class="rounded-2xl overflow-hidden border border-white/10">
+        <header class="px-5 pt-4 pb-3 flex items-center justify-between bg-white/5">
+          <h3 class="font-bold text-lg">Lil Kota the GOAT</h3>
+          <div class="flex gap-3 text-sm">
+            <a class="underline decoration-dotted hover:text-white" target="_blank" href="https://music.apple.com/us/artist/lil-kota-the-goat/1790003431">Apple Music</a>
+            <a class="underline decoration-dotted hover:text-white" target="_blank" href="https://music.youtube.com/channel/UCiMaMNo4hoGXMRG7HSIvrDA?si=UpUGIrA2j6VU9YRa">YouTube Music</a>
+          </div>
+        </header>
+        <iframe style="border:0; width:100%; height:352px" src="https://open.spotify.com/embed/artist/1dZWp4a39oZGelw7zChAyC" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      </article>
+
+    </div>
+  </section>
+
+  <footer class="border-t border-white/5 py-6 text-center text-white/50 text-sm">
+    © <span id="year"></span> NEWSAR. All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear()
+
+    // Tabs for releases (YouTube / Spotify)
+    document.querySelectorAll('.rel-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.rel-tab').forEach(b => b.classList.remove('bg-white','text-zinc-900','font-semibold'))
+        btn.classList.add('bg-white','text-zinc-900','font-semibold')
+        const key = btn.dataset.key
+        document.querySelectorAll('.rel-panel').forEach(p => p.classList.add('hidden'))
+        document.querySelector('#rel-' + key).classList.remove('hidden')
+      })
+    })
+  </script>
+</body>
+</html>
